@@ -1,0 +1,38 @@
+{
+    "job": {
+        "setting": {
+            "speed": {
+              "channel": 5
+            }
+        },
+        "content": [
+            {
+                "reader": {
+                    "name": "oraclereader",
+                    "parameter": {
+                        "username": "N10JZ",
+                        "password": "N10123456",
+                        "where": "",
+                        "connection": [
+                            {
+                                "querySql": [
+                                    "select * from HR"
+                                ],
+                                "jdbcUrl": [
+                                    "jdbc:oracle:thin:@192.168.0.112:1521:ORCL"
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "writer": {
+                    "name": "streamwriter",
+                    "parameter": {
+                        "visible": false,
+                        "encoding": "UTF-8"
+                    }
+                }
+            }
+        ]
+    }
+}
